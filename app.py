@@ -14,6 +14,7 @@ def get_db():
     return g.db
 
 @app.teardown_appcontext
+# Функція закриття з'єднання з базою даних
 def close_db(error):
     db = g.pop('db', None)
     if db is not None:
