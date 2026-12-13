@@ -1,3 +1,4 @@
+# Головний модуль Flask-застосунку
 from flask import Flask, render_template
 
 app = Flask(__name__)
@@ -6,6 +7,7 @@ app = Flask(__name__)
 def index():
     return render_template('index.html')
 
+# Маршрут сторінки реєстрації
 @app.route('/register')
 def register():
     return render_template('register.html')
